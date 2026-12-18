@@ -1,14 +1,23 @@
 # Kabir Poudel
 
-Computer Engineering graduate and M.Sc. student in AI and Data Engineering (University of Vaasa). Solid SQL and Linux foundation, hands-on experience parsing and analysing large volumes of log data, and a methodical, detail-oriented way of tracing problems to their cause.
+Computer Engineering graduate and M.Sc. student in AI and Data Engineering (University of Vaasa). Solid SQL and Linux foundation, hands-on experience parsing and analysing large volumes of data, and a methodical, detail-oriented way of tracing problems to their cause.
 
-[LinkedIn](https://www.linkedin.com/in/kabir-poudel-842a471b7) · [Email](mailto:poudelkabir31@gmail.com) · English (C1) · Finnish (A2) · Nepali (native)
+[LinkedIn](https://www.linkedin.com/in/kabir-poudel-842a471b7) · [Email](mailto:poudelkabir31@gmail.com) · English (C1) · Finnish (A1) · Nepali (native)
 
 **Open to:** junior, intern/trainee and part-time roles in security operations, application security, data engineering, or test & verification. Finland (on-site or hybrid) or remote within the EU.
 
 ---
 
 ## Projects
+
+**[iceye-sar-metadata-pipeline](https://github.com/kabi-ctr/iceye-sar-metadata-pipeline)**: Automated data engineering pipeline for ICEYE SAR satellite metadata.
+
+- Extracts SAR scene metadata from the ICEYE public STAC catalog using HTTPX and stores original JSON files in date-partitioned folders.
+- Transforms metadata with Python, loads it into DuckDB, and builds staging, intermediate and mart models using dbt.
+- Implements primary-key-based duplicate handling and dbt data quality tests for uniqueness and not-null constraints.
+- Automates daily pipeline execution through GitHub Actions, with manual triggering and artifact uploads.
+- Python · HTTPX · JSON · SQL · DuckDB · dbt · GitHub Actions
+
 
 **[train_punctuality_elt](https://github.com/kabi-ctr/train_punctuality_elt)**: ELT pipeline for Finnish train punctuality
 - Extracts every train run in Finland from the Digitraffic open API each day, lands the raw JSON, loads it into DuckDB and models punctuality marts in dbt.
